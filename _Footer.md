@@ -1,1 +1,1 @@
-dev.bot.pl
+http://test.dev.bot.pl
